@@ -61,7 +61,7 @@ def ask_points(frame_bgr:np.ndarray, preview_dir:str)->np.ndarray:
             if s=="": break
             try:
                 x,y=map(float,s.split()); pts.append([x,y,1.0])
-            except: print("  ex: 320 180")
+            except Exception: print("  ex: 320 180")
         if not pts:
             a=input("No points. [q]=quit, [r]=retry > ").strip().lower()
             if a.startswith("q"): raise SystemExit(0)
